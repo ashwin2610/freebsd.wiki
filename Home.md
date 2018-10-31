@@ -15,7 +15,7 @@ The aim of this project is to implement a modified version of the CoDel (Control
 
 ### Week 3
 * Made the required changes to the implementation of CoDel in FreeBSD
-
+* Documented the changes made.
 
 
 
