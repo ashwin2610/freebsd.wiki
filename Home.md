@@ -21,5 +21,9 @@ The aim of this project is to implement a modified version of the CoDel (Control
 * Installed FreeBSD on Oracle VirtualBox.
 * Compiled the custom FreeBSD kernel with the required changes.
 
+### Week 5
+* Dual booted FreeBSD in lab system.
+* Created man pages for CoDel and Modified CoDel.
+
 
 
